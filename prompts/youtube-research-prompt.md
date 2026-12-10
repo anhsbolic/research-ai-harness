@@ -1,4 +1,4 @@
-Analyze this YouTube video: 
+Analyze this YouTube video: <URL>
 
 Create a `summary.md` file in English with the following strict constraints:
 - **Style:** Lean, compact, straightforward, bullet-pointed. Zero narrative, zero introductory/closing fluff, no storytelling.
